@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 140, 149, 0.1), rgba(240, 253, 255, 0.9));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.booking-modal {
+  background: white;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 20px 60px rgba(0, 140, 149, 0.15);
+  animation: modalSlideIn 0.3s ease-out;
+  position: relative;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.modal-header h2 {
+  color: #008C95;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #f1f5f9;
+  color: #008C95;
+}
+
+.booking-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.progress-bar {
+  background: linear-gradient(135deg, #008C95, #005A70);
+  padding: 1.5rem;
+  color: white;
+}
+
+.progress-steps {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+
+.progress-step.active {
+  opacity: 1;
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.progress-step.active .step-number {
+  background: white;
+  color: #008C95;
+}
+
+.step-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.doctor-summary {
+  background: linear-gradient(135deg, #f0fdff, #e8f4f8);
+  border-bottom: 1px solid #e8f4f8;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.doctor-summary h3 {
+  margin: 0 0 0.5rem 0;
+  color: #2c3e50;
+  font-size: 1.3rem;
+}
+
+.specialization {
+  color: #008C95;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.doctor-summary .fee {
+  color: #28a745;
+  font-weight: 600;
+  margin: 0;
+}
+
+.step-content {
+  padding: 2rem;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-form {
+  width: 100%;
+  text-align: center;
+}
+
+.step-form h4 {
+  color: #008C95;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.selected-date,
+.appointment-summary {
+  background: #f0fdff;
+  color: #008C95;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.date-input {
+  width: 100%;
+  max-width: 300px;
+  padding: 1rem;
+  border: 2px solid #e8f4f8;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.date-input:focus {
+  outline: none;
+  border-color: #008C95;
+  box-shadow: 0 0 0 3px rgba(0, 140, 149, 0.1);
+}
+
+.time-slots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.time-slot {
+  background: white;
+  border: 2px solid #e8f4f8;
+  border-radius: 12px;
+  padding: 0.875rem 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.time-slot:hover {
+  border-color: #008C95;
+  background: #f0fdff;
+}
+
+.time-slot.selected {
+  background: #008C95;
+  color: white;
+  border-color: #008C95;
+}
+
+.issue-textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e8f4f8;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.issue-textarea:focus {
+  outline: none;
+  border-color: #008C95;
+  box-shadow: 0 0 0 3px rgba(0, 140, 149, 0.1);
+}
+
+.char-count {
+  text-align: right;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 0.5rem;
+}
+
+.step-actions {
+  padding: 1.5rem 2rem;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.back-btn {
+  background: white;
+  color: #64748b;
+  border: 2px solid #e8f4f8;
+  padding: 0.875rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.back-btn:hover {
+  border-color: #008C95;
+  color: #008C95;
+}
+
+.next-btn,
+.confirm-btn {
+  background: linear-gradient(135deg, #008C95, #005A70);
+  color: white;
+  border: none;
+  padding: 0.875rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  flex: 1;
+  max-width: 200px;
+  margin-left: auto;
+}
+
+.next-btn:hover:not(:disabled),
+.confirm-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #005A70, #003d4a);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 140, 149, 0.3);
+}
+
+.next-btn:disabled,
+.confirm-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.success-toast,
+.error-toast {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  z-index: 1001;
+  animation: slideInRight 0.3s ease-out;
+  font-family: 'Inter', sans-serif;
+  max-width: 400px;
+}
+
+.success-toast {
+  border: 1px solid #10b981;
+}
+
+.error-toast {
+  border: 1px solid #ef4444;
+}
+
+.success-icon,
+.error-icon {
+  font-size: 1.5rem;
+  margin-top: 0.1rem;
+}
+
+.success-text,
+.error-text {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.success-text {
+  color: #065f46;
+}
+
+.error-text {
+  color: #991b1b;
+}
+
+.success-details,
+.error-details {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.success-details {
+  color: #047857;
+}
+
+.error-details {
+  color: #dc2626;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes modalSlideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .modal-overlay {
+    padding: 0.5rem;
+  }
+  
+  .progress-steps {
+    gap: 1rem;
+  }
+  
+  .step-content {
+    padding: 1.5rem;
+    min-height: 250px;
+  }
+  
+  .time-slots {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+  
+  .time-slot {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.8rem;
+  }
+  
+  .step-actions {
+    padding: 1rem;
+    flex-direction: column;
+  }
+  
+  .next-btn,
+  .confirm-btn {
+    max-width: none;
+    margin-left: 0;
+  }
+  
+  .success-toast,
+  .error-toast {
+    top: 1rem;
+    right: 1rem;
+    left: 1rem;
+  }
+}

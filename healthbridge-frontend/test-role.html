@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Role Test</title>
+</head>
+<body>
+    <h1>Role Testing</h1>
+    <button onclick="setDoctorRole()">Set Doctor Role</button>
+    <button onclick="setPatientRole()">Set Patient Role</button>
+    <button onclick="clearStorage()">Clear Storage</button>
+    <button onclick="checkRole()">Check Current Role</button>
+    
+    <div id="output"></div>
+    
+    <script>
+        function setDoctorRole() {
+            localStorage.setItem('token', 'test-token');
+            localStorage.setItem('role', 'ROLE_DOCTOR');
+            document.getElementById('output').innerHTML = 'Doctor role set';
+        }
+        
+        function setPatientRole() {
+            localStorage.setItem('token', 'test-token');
+            localStorage.setItem('role', 'ROLE_USER');
+            document.getElementById('output').innerHTML = 'Patient role set';
+        }
+        
+        function clearStorage() {
+            localStorage.clear();
+            document.getElementById('output').innerHTML = 'Storage cleared';
+        }
+        
+        function checkRole() {
+            const role = localStorage.getItem('role');
+            const token = localStorage.getItem('token');
+            document.getElementById('output').innerHTML = `Role: ${role}, Token: ${token}`;
+        }
+    </script>
+</body>
+</html>

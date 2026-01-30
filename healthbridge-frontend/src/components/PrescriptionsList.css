@@ -1,0 +1,228 @@
+.prescriptions-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1E2D3D;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #64748B;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1E2D3D;
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  color: #64748B;
+}
+
+.prescriptions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.prescription-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.prescription-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.prescription-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #F0F9FF, #E0F2FE);
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.prescription-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.prescription-info {
+  flex: 1;
+}
+
+.doctor-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1E2D3D;
+  margin-bottom: 0.25rem;
+}
+
+.appointment-date {
+  font-size: 0.9rem;
+  color: #64748B;
+  margin: 0;
+}
+
+.download-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #008C95, #005A70);
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.download-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 140, 149, 0.3);
+}
+
+.download-icon {
+  font-size: 1rem;
+}
+
+.prescription-content {
+  padding: 1.5rem;
+}
+
+.diagnosis {
+  margin-bottom: 1.5rem;
+}
+
+.diagnosis h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1E2D3D;
+  margin-bottom: 0.5rem;
+}
+
+.diagnosis p {
+  color: #64748B;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.medicines {
+  margin-bottom: 1.5rem;
+}
+
+.medicines h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1E2D3D;
+  margin-bottom: 0.75rem;
+}
+
+.medicines-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.medicine-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+  color: #64748B;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.medicine-item:last-child {
+  border-bottom: none;
+}
+
+.medicine-icon {
+  font-size: 1rem;
+  color: #008C95;
+}
+
+.prescription-date {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: #F8FAFC;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.date-label {
+  color: #64748B;
+}
+
+.date-value {
+  font-weight: 500;
+  color: #1E2D3D;
+}
+
+@media (max-width: 768px) {
+  .prescriptions-list {
+    padding: 1rem 0;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .prescriptions-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .prescription-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .download-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

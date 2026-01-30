@@ -1,0 +1,224 @@
+.chat-placeholder {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1E2D3D;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #64748B;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.chat-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.placeholder-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.placeholder-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.placeholder-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1E2D3D;
+  margin-bottom: 1rem;
+}
+
+.placeholder-card p {
+  color: #64748B;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  text-align: left;
+}
+
+.feature-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  color: #64748B;
+}
+
+.feature-icon {
+  font-size: 1rem;
+  color: #10B981;
+}
+
+.placeholder-actions {
+  margin-top: 2rem;
+}
+
+.notify-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, #008C95, #005A70);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 0 auto;
+}
+
+.notify-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 140, 149, 0.3);
+}
+
+.btn-icon {
+  font-size: 1.1rem;
+}
+
+.chat-preview {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.preview-header {
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, #F0F9FF, #E0F2FE);
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.preview-header h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1E2D3D;
+  margin: 0;
+}
+
+.preview-messages {
+  padding: 1.5rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.message {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  align-items: flex-start;
+}
+
+.message.patient-message {
+  flex-direction: row-reverse;
+}
+
+.message-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #F1F5F9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.message-content {
+  flex: 1;
+  max-width: 70%;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.sender-name {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #64748B;
+}
+
+.message-time {
+  font-size: 0.75rem;
+  color: #94A3B8;
+}
+
+.message-content p {
+  background: #F8FAFC;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  margin: 0;
+  font-size: 0.9rem;
+  color: #1E2D3D;
+  line-height: 1.4;
+}
+
+.patient-message .message-content p {
+  background: linear-gradient(135deg, #008C95, #005A70);
+  color: white;
+}
+
+@media (max-width: 1024px) {
+  .chat-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .chat-placeholder {
+    padding: 1rem 0;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .placeholder-card {
+    padding: 1.5rem;
+  }
+  
+  .preview-messages {
+    padding: 1rem;
+  }
+  
+  .message-content {
+    max-width: 85%;
+  }
+}

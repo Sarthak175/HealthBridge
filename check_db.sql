@@ -1,0 +1,4 @@
+SHOW DATABASES;
+USE healthbridge;
+SHOW TABLES;
+SELECT * FROM users LIMIT 5;
